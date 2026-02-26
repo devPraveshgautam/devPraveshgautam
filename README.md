@@ -1,6 +1,6 @@
 <div align="center" style="margin-bottom: 16px;">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&text=Ghanashyam%20Budhathoki&fontSize=42&desc=Mobile%20Application%20and%20Web%20Developer"
+    src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&text=Prashant%20Gautam&fontSize=42&desc=Mobile%20Application%20and%20Web%20Developer"
     width="100%"
   />
 </div>
@@ -23,7 +23,6 @@ A passionate mobile application developer
 <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 10px;">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="HTML5">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="CSS3">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="30" alt="PHP">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="30" alt="Dart">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="30" alt="Flutter">
 </div>
