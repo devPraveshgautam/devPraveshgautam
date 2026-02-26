@@ -60,6 +60,8 @@ A passionate mobile application developer
   <a href="mailto:praveshgautamofficial@gmail.com" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&color=D14836&logoColor=white&style=for-the-badge" height="35" alt="gmail logo" />
   </a>
+ <a href="https://linkedIn: https://www.linkedin.com/in/pravesh-gautam-5a1631398/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&color=0A66C2&logoColor=white&style=for-the-badge" height="35" alt="linkedin logo" />
    <a href="github: https://github.com/devPraveshgautam" target="_blank">
     <img src="https://img.shields.io/static/v1?message=GitHub&logo=github&color=181717&logoColor=white&style=for-the-badge" height="35" alt="github logo" />
   </a>
