@@ -1,11 +1,11 @@
 <div align="center" style="margin-bottom: 16px;">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&text=Prashant%20Gautam&fontSize=42&desc=Mobile%20Application%20and%20Web%20Developer"
+    src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&text=Pravesh%20Gautam&fontSize=42&desc=Mobile%20Application%20and%20Web%20Developer"
     width="100%"
   />
 </div>
 
-# 💫 Hi, I'm Prashant Gautam
+# 💫 Hi, I'm Pravesh Gautam
 A passionate mobile application developer
 
 <img src="https://komarev.com/ghpvc/?username=devPraveshgautam&style=plastic&color=blueviolet" alt="Profile Views"/>  
